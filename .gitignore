@@ -1,0 +1,7 @@
+result
+result-*
+.tmp*
+build/
+nimble.paths
+*.apk
+*.app/
